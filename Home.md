@@ -1,4 +1,4 @@
 # Home
-Welcome to the GRUPO19-2025-PROYINF wiki!
+Bienvenidos a la wiki del GRUPO19-2025-PROYINF!
 
-* [Objetivos bla bla](objetivo)
+* [Objetivos y criterios de éxito](objetivo)
