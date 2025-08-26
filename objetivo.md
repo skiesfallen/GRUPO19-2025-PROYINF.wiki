@@ -1,2 +1,2 @@
-# Objetivo
-BLA BLA
+# Objetivos y criterios de éxito
+Desarrollar aqui...
