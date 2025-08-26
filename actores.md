@@ -1,3 +1,0 @@
-# Actores relevantes y Diagrama de contexto
-
-Desarrollar aquí...
