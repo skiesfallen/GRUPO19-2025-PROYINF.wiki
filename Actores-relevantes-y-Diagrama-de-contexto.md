@@ -8,3 +8,7 @@ En el marco del proyecto sobre la digitalización de créditos podemos identific
 
 * **Servicios de terceros y proveedores externos**: Son aquellos que entregan soluciones complementarias al sistema a crear. Estas pueden cooperar con accesos más rápidos al sistema, como pueden ser una API a clave única, o su veces puede cooperar con pagos más eficientes y seguros como Transbank o Onepay.
 
+# Diagramas de contexto
+
+Aqui colocar el diagrama de contexto del proyecto.
+
